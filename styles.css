@@ -1,0 +1,22 @@
+body  {
+  margin: 20px;
+  font-family: "Instrument Serif", serif;
+}
+
+.avatar {
+  width: 150px;
+  margin-right: 50px;
+}
+
+.card {
+  width: 400px;
+  margin: 0 auto;
+  background-color: #d2c8c6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #010101;
+  border-bottom: 6px solid #6f635d;
+  border-radius: 10px;
+}
+
